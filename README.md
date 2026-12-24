@@ -203,7 +203,7 @@ Secure SMTP/
 
 ### Prerequisites
 - **Python 3.10+** (with virtual environment)
-- **Node.js 18+** & npm
+- **Node.js 18+** & npm. 
 - **MongoDB** running locally or in Docker
 
 ### 1. Launch the Full Stack (Single Command)
